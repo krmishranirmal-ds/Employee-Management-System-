@@ -1,0 +1,4 @@
+Name,ID,Designation,Age,Address,Salary,Email,Password
+Saksham,M02,Manager,22,kathmandu,,Saksh@gmail.com,Sak@123
+Sirish,M05,Manager,23,ghattekulo,90000,sirish@gmail.com,Sirish@123
+Dhrik,M10,Manager,20,Biratnagar,100000,dhrik2gmail.com,Dhrik@123
